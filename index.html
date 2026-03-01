@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusiva: La irónica vida de Adrián Osterman | celeb.mx</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+
+        :root {
+            --primary: #ff0055;
+            --dark: #111111;
+            --light: #ffffff;
+            --gray: #f4f4f4;
+            --text-main: #333333;
+            --font-sans: 'Poppins', sans-serif;
+            --font-serif: 'Playfair Display', serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            color: var(--text-main);
+            background-color: var(--gray);
+            line-height: 1.6;
+        }
+
+        /* Navbar */
+        header {
+            background-color: var(--dark);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-family: var(--font-sans);
+            font-weight: 900;
+            font-size: 2rem;
+            color: var(--light);
+            text-decoration: none;
+            letter-spacing: -1px;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: var(--light);
+            text-decoration: none;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: var(--light);
+            padding: 4rem 5% 2rem;
+            text-align: center;
+            border-bottom: 5px solid var(--primary);
+        }
+
+        .category {
+            color: var(--primary);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+
+        .hero h1 {
+            font-family: var(--font-serif);
+            font-size: 3.5rem;
+            color: var(--dark);
+            line-height: 1.1;
+            max-width: 900px;
+            margin: 0 auto 1.5rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            font-weight: 300;
+        }
+
+        .author-info {
+            font-size: 0.9rem;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 700;
+        }
+
+        /* Article Content */
+        .article-container {
+            max-width: 800px;
+            margin: -2rem auto 3rem;
+            background: var(--light);
+            padding: 4rem;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            position: relative;
+        }
+        
+        .article-image {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            object-fit: cover;
+        }
+
+        .intro-text {
+            font-size: 1.15rem;
+            margin-bottom: 3rem;
+        }
+
+        .intro-text p {
+            margin-bottom: 1.5rem;
+        }
+
+        .intro-text p:first-child::first-letter {
+            font-family: var(--font-serif);
+            font-size: 4rem;
+            color: var(--primary);
+            float: left;
+            line-height: 0.8;
+            margin-right: 10px;
+            margin-top: 5px;
+        }
+
+        /* Q&A Styles */
+        .interview-block {
+            margin-bottom: 2.5rem;
+        }
+
+        .question {
+            font-family: var(--font-sans);
+            font-weight: 900;
+            font-size: 1.2rem;
+            color: var(--dark);
+            margin-bottom: 1rem;
+            border-left: 4px solid var(--primary);
+            padding-left: 1rem;
+            background-color: #fcfcfc;
+            padding-top: 0.5rem;
+            padding-bottom: 0.5rem;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .answer {
+            font-size: 1.1rem;
+            color: #444;
+            padding-left: 1.25rem;
+        }
+
+        .answer p {
+            margin-bottom: 1rem;
+        }
+
+        .answer strong {
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .pull-quote {
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            color: var(--dark);
+            text-align: center;
+            margin: 3rem 0;
+            padding: 2rem 0;
+            border-top: 1px solid #eee;
+            border-bottom: 1px solid #eee;
+            line-height: 1.3;
+        }
+        
+        .pull-quote span {
+            color: var(--primary);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: var(--light);
+            text-align: center;
+            padding: 3rem 5%;
+        }
+
+        .social-tags {
+            margin-top: 2rem;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .tag {
+            background: #eee;
+            color: var(--dark);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .article-container { padding: 2rem; margin-top: 0; border-radius: 0; }
+            .pull-quote { font-size: 1.5rem; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">celeb<span>.mx</span></a>
+        <div class="nav-links">
+            <a href="#">Farándula</a>
+            <a href="#">Entrevistas</a>
+            <a href="#">Influencers</a>
+            <a href="#">Estilo de Vida</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <span class="category">Entrevista Exclusiva</span>
+        <h1>Adrián Osterman: “Padezco anhedonia musical, pero terminé escribiendo para otros artistas”</h1>
+        <p class="hero-subtitle">El creador detrás de ValmaReaper y Adrianovlogs se sincera sobre su infancia solitaria, sus inicios con una cámara Handycam y un currículum lleno de ironías increíbles.</p>
+        <div class="author-info">Por Redacción Celeb | 1 de Marzo, 2026</div>
+    </section>
+
+    <main class="article-container">
+        
+        <img src="https://i.ibb.co/Psr3bRks/Captura-de-pantalla-2026-03-01-a-la-s-1-42-39-p-m.png" alt="Adrián Osterman Valentin" class="article-image">
+
+        <div class="intro-text">
+            <p>A Adrián Osterman Valentin lo conocemos por su carisma desbordante frente a la cámara, pero detrás del éxito digital hay una mente que opera a través de contradicciones fascinantes. ¿Quién imaginaría que alguien que vendía gemas místicas era profundamente ateo, o que hacía marketing deportivo sin conocer la cara de Cristiano Ronaldo?</p>
+            <p>Nos sentamos con él para desentrañar cómo un niño solitario que odiaba editar videos terminó trabajando para las marcas audiovisuales más imponentes del mundo, creando música que no puede sentir y forjando una comunidad masiva en internet. Una charla donde la honestidad y el humor negro nunca faltaron.</p>
+        </div>
+
+        <div class="interview-block">
+            <div class="question">celeb.mx: Adrián, bienvenido. Tu historia con las cámaras empezó siendo súper niño, a los 10 años, pero tengo entendido que no fue exactamente por iniciativa propia...</div>
+            <div class="answer">
+                <p><strong>Adrián:</strong> (Risas) ¡Para nada! Literalmente mi mamá me obligó. Me metió a un taller de edición de video con iMovie en mi escuela. Las computadoras eran viejísimas, unas reliquias, pero ahí descubrí algo clave para mí: no me gustaba editar, lo que a mí me apasionaba era grabar.</p>
+            </div>
+        </div>
+
+        <div class="interview-block">
+            <div class="question">celeb.mx: ¿Y cómo hiciste para pasar del iMovie del colegio a grabar tus propias cosas?</div>
+            <div class="answer">
+                <p><strong>Adrián:</strong> Bueno, a los 11 años me dieron una filmadora Handycam y con esa hice mis mejores videos. Grababa absolutamente todo lo que se me cruzaba por enfrente, me volvía loco experimentando con las luces, los ángulos... Luego, para mis 13 años, ahorré todas mis propinas y me compré una GoPro Hero 1 en una tienda de accesorios para motos. ¡Esa cámara fue mi compañera de aventuras!</p>
+            </div>
+        </div>
+
+        <div class="interview-block">
+            <div class="question">celeb.mx: Ese fue justo el año (2013) en que das el salto a YouTube y Taringa. ¿Cómo cambió tu vida social empezar tu vlog 'The Crazy World'?</div>
+            <div class="answer">
+                <p><strong>Adrián:</strong> Uf, fue un salvavidas total. Hablaba de mi vida, de cómics, de películas, de lo que fuera. Eso cambió todo para mí porque de niño nunca había tenido amigos. Mi familia se mudaba mucho y yo vivía en lugares apartados donde los demás chicos simplemente no querían ir. Gracias a YouTube conseguí mis primeros amigos reales: conocí a la comunidad de youtubers en México y, tiempo después cuando me mudé a Lima, a varios creadores de Perú.</p>
+            </div>
+        </div>
+        
+        <div class="interview-block">
+            <div class="question">celeb.mx: Terminaste la secundaria a los 16, y en 2022 te graduaste de la universidad. De repente, tu currículum explota: trabajaste como audiovisual para Casio, Korg, Gibson, Marshall... Pero aquí hay un secreto irónico, ¿verdad?</div>
+            <div class="answer">
+                <p><strong>Adrián:</strong> ¡La ironía más grande de mi vida! Descubrí a los 15 años que padezco de <em>anhedonia musical</em>. Básicamente, mi cerebro no procesa el placer al escuchar música; me es totalmente indiferente. Me di cuenta en la escuela cuando ponían canciones y yo no sentía absolutamente nada, me daba igual. Y con esa condición, mira las vueltas de la vida, terminé trabajando en marketing y como audiovisual para las empresas musicales más importantes del mundo.</p>
+            </div>
+        </div>
+
+        <div class="interview-block">
+            <div class="question">celeb.mx: ¡Qué locura! Y no solo trabajas para ellos, sino que durante la pandemia vuelves a TikTok, te reencuentras con tus fans de Vine y te metes a hacer música por tu cuenta.</div>
+            <div class="answer">
+                <p><strong>Adrián:</strong> Sí, la comunidad de Vine me apoyó muchísimo en mi regreso. Gracias a ellos conocí a personas que me introdujeron al mundo musical de otra forma. Esa ironía me llevó a crear mi propio proyecto como ValmaReaper, y no solo eso: me abrió las puertas para trabajar como escritor fantasma (ghostwriter) y producir música para otros artistas. ¡Yo! ¡Alguien que no "siente" la música! Es increíble.</p>
+            </div>
+        </div>
+
+        <div class="pull-quote">
+            "Para mí Messi y Cristiano <span>eran la misma persona</span>, no les ponía rostro... y aún así terminé trabajando para una <span>agencia de marketing deportivo</span>."
+        </div>
+
+        <div class="interview-block">
+            <div class="question">celeb.mx: Pero la música no es la única contradicción en tu carrera laboral. Escuché una anécdota tuya con el fútbol que no tiene precio...</div>
+            <div class="answer">
+                <p><strong>Adrián:</strong> (Se carcajea) Te juro que es verdad. Nunca en la vida me interesó el deporte, no me sabía los nombres de los jugadores de fútbol, de básquet o de tenis. Te digo más: hubo un tiempo en que, para mí, Messi y Cristiano Ronaldo eran la misma persona, no les ponía rostro. Y aún con esa ignorancia total, ¡terminé trabajando para una agencia de marketing deportivo durante dos años!</p>
+            </div>
+        </div>
+
+        <div class="interview-block">
+            <div class="question">celeb.mx: ¿Y qué me dices de tu etapa trabajando con piedras preciosas y cuarzos? Tengo entendido que tú no eres exactamente una persona espiritual.</div>
+            <div class="answer">
+                <p><strong>Adrián:</strong> Soy la persona más atea de toda mi familia, y terminé llevando las redes y las webs de una de las empresas de gemas y piedras semipreciosas más grandes del país. Me impresionó lo mucho que se puede monetizar la fe. Una simple piedra, sacada de una cantera, sin tratar, solo por limpiarla ya valía decenas de dólares. Me tocó inventar horóscopos, redactar leyendas místicas para gemas de cristal... fueron los años más <em>Steven Universe</em> que he tenido en mi vida. (Risas).</p>
+            </div>
+        </div>
+
+        <div class="interview-block">
+            <div class="question">celeb.mx: Oye, con todo este historial tan diverso y loquísimo, ¿qué te falta hacer? ¿Con qué sueñas hoy?</div>
+            <div class="answer">
+                <p><strong>Adrián:</strong> Mira, a nivel súper personal, a veces le tengo envidia a la gente delgada; ¡yo me como un caramelo y subo tres kilos! Y a nivel profesional, no sé qué me depare el futuro, probablemente termine trabajando en algún estudio de animación japonesa, ¡ya que tampoco me gusta el anime! Pero si hablamos de mi verdadero sueño... mi sueño es trabajar en una película y que mi nombre salga ahí, rodando en los créditos finales. Eso sería todo para mí.</p>
+            </div>
+        </div>
+
+        <div class="social-tags">
+            <span class="tag">Adrián Osterman</span>
+            <span class="tag">ValmaReaper</span>
+            <span class="tag">Entrevista Exclusiva</span>
+            <span class="tag">Youtubers</span>
+            <span class="tag">Farándula</span>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 celeb.mx - Todos los derechos reservados. El portal #1 de entretenimiento en México.</p>
+    </footer>
+
+</body>
+</html>
